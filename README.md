@@ -7,6 +7,8 @@ Senior backend engineer (ex-Thoughtworks), based in Ho Chi Minh City. I build ev
 - 🔍 **Reliability review** of your .NET message processing: fixed price, one week
 - 🛠️ **Fix sprints** and **part-time backend capacity**
 
+📦 Example: [reliable-orders](https://github.com/HungGithubUser/reliable-orders): outbox, idempotent Kafka consumers, optimistic concurrency, Testcontainers tests.
+
 📫 hungduong150698@gmail.com · 🌐 [hunggithubuser.github.io](https://hunggithubuser.github.io)
 
 <sub>C# · .NET · ASP.NET Core · Kafka · AWS · PostgreSQL · Marten · Docker · Kubernetes</sub>
