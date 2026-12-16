@@ -11,6 +11,12 @@ Senior backend engineer (ex-Thoughtworks), based in Ho Chi Minh City. I build ev
 
 ✍️ Blog: [Reliable message processing in .NET](https://hunggithubuser.github.io/reliable-backend/blog/): outbox, idempotent consumers, retries, ordering, testing failure.
 
+📈 Latest, each measured with tests:
+- [One setting took an outbox relay from 170 to 4,000 Kafka messages a second](https://hunggithubuser.github.io/reliable-backend/blog/kafka-outbox-relay-linger-ms-dotnet.html)
+- [Per-key parallel Kafka consumers: 7.8 s → 0.31 s without breaking order or losing offsets](https://hunggithubuser.github.io/reliable-backend/blog/kafka-parallel-consumer-dotnet.html)
+- [The outbox relay that silently skips messages (sequence ids vs commit order in PostgreSQL)](https://hunggithubuser.github.io/reliable-backend/blog/outbox-commit-order-postgresql.html)
+- [Outbox relay latency: polling vs LISTEN/NOTIFY, measured](https://hunggithubuser.github.io/reliable-backend/blog/outbox-listen-notify-dotnet.html)
+
 📦 Example: [reliable-orders](https://github.com/HungGithubUser/reliable-orders): outbox, idempotent Kafka consumers, optimistic concurrency, Testcontainers tests.
 
 📫 hungduong150698@gmail.com · 🌐 [hunggithubuser.github.io](https://hunggithubuser.github.io)
