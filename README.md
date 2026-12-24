@@ -10,7 +10,7 @@ Senior .NET engineer (ex-Thoughtworks), based in Ho Chi Minh City. Example: [4 m
 ✍️ Blog: [Reliable message processing in .NET](https://hunggithubuser.github.io/reliable-backend/blog/): outbox, idempotent consumers, retries, ordering, testing failure.
 
 📈 Latest, each measured with tests:
-- [One setting took an outbox relay from 170 to 4,000 Kafka messages a second](https://hunggithubuser.github.io/reliable-backend/blog/kafka-outbox-relay-linger-ms-dotnet.html)
+- [One line made my .NET Kafka outbox relay over 10 times faster](https://hunggithubuser.github.io/reliable-backend/blog/kafka-outbox-relay-linger-ms-dotnet.html)
 - [Per-key parallel Kafka consumers: 7.8 s → 0.31 s without breaking order or losing offsets](https://hunggithubuser.github.io/reliable-backend/blog/kafka-parallel-consumer-dotnet.html)
 - [The outbox relay that silently skips messages (sequence ids vs commit order in PostgreSQL)](https://hunggithubuser.github.io/reliable-backend/blog/outbox-commit-order-postgresql.html)
 - [Outbox relay latency: polling vs LISTEN/NOTIFY, measured](https://hunggithubuser.github.io/reliable-backend/blog/outbox-listen-notify-dotnet.html)
