@@ -1,9 +1,10 @@
 ### Hi, I'm Hung. I find and fix backend bugs, and prove it with a test.
 
-Senior .NET engineer (ex-Thoughtworks), based in Ho Chi Minh City. Example: [4 messaging bugs in Microsoft's eShop](https://github.com/HungGithubUser/eshop-reliability-review), each shown by a failing test ([shared with the eShop team](https://github.com/dotnet/eShop/issues/1134)).
+.NET backend engineer (ex-Thoughtworks), based in Ho Chi Minh City. Example: [4 messaging bugs in Microsoft's eShop](https://github.com/HungGithubUser/eshop-reliability-review), each shown by a failing test ([shared with the eShop team](https://github.com/dotnet/eShop/issues/1134)).
 
 **Available part-time** for EU teams, 15–20 h/week during your afternoons (12:00–17:00 CET).
 
+- 🐞 **[One bug fixed](https://hunggithubuser.github.io/reliable-backend/bugfix.html)**, with a test that proves it: .NET, Ruby on Rails, Node.js or PostgreSQL, from $60 on Upwork, no charge if I cannot reproduce it
 - 🔍 **Reliability review** of your .NET message processing: €450 fixed, one week, no fee if it finds nothing worth fixing
 - 🛠️ **Fix sprints** and **part-time backend capacity**
 
