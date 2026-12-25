@@ -18,6 +18,8 @@
 
 📦 Example: [reliable-orders](https://github.com/HungGithubUser/reliable-orders): outbox, idempotent Kafka consumers, optimistic concurrency, Testcontainers tests.
 
+🖨️ Example: [shop-order-sample](https://github.com/HungGithubUser/shop-order-sample): each paid Shopify order becomes one print job, or the shop owner gets a message (TypeScript, PostgreSQL). A sample made with AI tools, not client work, tested with a stand-in printer and never run against Shopify or a real printing company.
+
 📫 hungduong150698@gmail.com · 🌐 [hunggithubuser.github.io](https://hunggithubuser.github.io)
 
 <sub>C# · .NET · ASP.NET Core · Kafka · AWS · PostgreSQL · Marten · Docker · Kubernetes</sub>
