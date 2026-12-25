@@ -4,7 +4,7 @@
 
 **Available part-time** for EU teams, 15–20 h/week during your afternoons (12:00–17:00 CET).
 
-- 🐞 **[One bug fixed](https://hunggithubuser.github.io/reliable-backend/bugfix.html)**, with a test that proves it: .NET, Ruby on Rails, Node.js or PostgreSQL, from $60 on Upwork, no charge if I cannot reproduce it
+- 🐞 **[One bug fixed](https://hunggithubuser.github.io/reliable-backend/bugfix.html)**, with a test that proves it: .NET, Ruby on Rails, Node.js or PostgreSQL, from $60 on Upwork. If I cannot reproduce or fix it, I cancel and you get my full price back; Upwork may keep its own client fee
 - 🔍 **Reliability review** of your .NET message processing: €450 fixed, one week, no fee if it finds nothing worth fixing
 - 🛠️ **Fix sprints** and **part-time backend capacity**
 
@@ -22,4 +22,4 @@
 
 📫 hungduong150698@gmail.com · 🌐 [hunggithubuser.github.io](https://hunggithubuser.github.io)
 
-<sub>C# · .NET · ASP.NET Core · Kafka · AWS · PostgreSQL · Marten · Docker · Kubernetes</sub>
+<sub>C# · .NET · ASP.NET Core · EF Core · Ruby on Rails · TypeScript · Kafka · PostgreSQL · SQL Server · AWS · Marten · Wolverine · Docker · Kubernetes</sub>
