@@ -13,8 +13,8 @@
 📈 Latest, each measured with tests:
 - [One line made my .NET Kafka outbox relay over 10 times faster](https://hunggithubuser.github.io/reliable-backend/blog/kafka-outbox-relay-linger-ms-dotnet.html)
 - [Per-key parallel Kafka consumers: over 20x throughput without breaking order or losing offsets](https://hunggithubuser.github.io/reliable-backend/blog/kafka-parallel-consumer-dotnet.html)
-- [The outbox relay that silently skips messages (sequence ids vs commit order in PostgreSQL)](https://hunggithubuser.github.io/reliable-backend/blog/outbox-commit-order-postgresql.html)
-- [Outbox relay latency: polling vs LISTEN/NOTIFY, measured](https://hunggithubuser.github.io/reliable-backend/blog/outbox-listen-notify-dotnet.html)
+- [AI wrote one payment service 30 times: the test](https://hunggithubuser.github.io/reliable-backend/blog/ai-written-code-in-production.html)
+- [Kafka in .NET: find your problem by symptom](https://hunggithubuser.github.io/reliable-backend/blog/kafka-dotnet-reliability-guide.html)
 
 📦 Example: [reliable-orders](https://github.com/HungGithubUser/reliable-orders): outbox, idempotent Kafka consumers, optimistic concurrency, Testcontainers tests.
 
