@@ -6,7 +6,7 @@
 
 - 🐞 **[One bug fixed](https://hunggithubuser.github.io/reliable-backend/bugfix.html)**, with a test that proves it: .NET, Ruby on Rails, Node.js or PostgreSQL, from $60 on Upwork. If I cannot reproduce or fix it, I cancel and you get my full price back; Upwork may keep its own client fee
 - 🔍 **Reliability review** of your .NET message processing: €450 fixed, one week, no fee if you find nothing useful in it
-- 🛠️ **Fix sprints** and **part-time backend capacity**
+- 🛠️ **Part-time backend work**: €40/hour
 
 ✍️ Blog: [Reliable message processing in .NET](https://hunggithubuser.github.io/reliable-backend/blog/): outbox, idempotent consumers, retries, ordering, testing failure.
 
