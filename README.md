@@ -5,7 +5,7 @@
 **Available part-time** for EU teams, 15–20 h/week during your afternoons (12:00–17:00 CET).
 
 - 🐞 **[One bug fixed](https://hunggithubuser.github.io/reliable-backend/bugfix.html)**, with a test that proves it: .NET, Ruby on Rails, Node.js or PostgreSQL, from $60 on Upwork. If I cannot reproduce or fix it, I cancel and you get my full price back; Upwork may keep its own client fee
-- 🔍 **Reliability review** of your .NET message processing: €450 fixed, one week, no fee if it finds nothing worth fixing
+- 🔍 **Reliability review** of your .NET message processing: €450 fixed, one week, no fee if you find nothing useful in it
 - 🛠️ **Fix sprints** and **part-time backend capacity**
 
 ✍️ Blog: [Reliable message processing in .NET](https://hunggithubuser.github.io/reliable-backend/blog/): outbox, idempotent consumers, retries, ordering, testing failure.
@@ -15,6 +15,8 @@
 - [Per-key parallel Kafka consumers: over 20x throughput without breaking order or losing offsets](https://hunggithubuser.github.io/reliable-backend/blog/kafka-parallel-consumer-dotnet.html)
 - [AI wrote one payment service 30 times: the test](https://hunggithubuser.github.io/reliable-backend/blog/ai-written-code-in-production.html)
 - [Kafka in .NET: find your problem by symptom](https://hunggithubuser.github.io/reliable-backend/blog/kafka-dotnet-reliability-guide.html)
+
+🐞 Three small bug fixes, each with a failing test, the smallest fix and a note (own examples, made with AI tools): [a .NET page that got slower every month](https://github.com/HungGithubUser/dotnet-slow-page-bugfix) · [a TypeScript report that missed its last day](https://github.com/HungGithubUser/node-missing-last-day-bugfix) · [a payment counted twice in Rails](https://github.com/HungGithubUser/rails-payment-webhook-bugfix)
 
 📦 Example: [reliable-orders](https://github.com/HungGithubUser/reliable-orders): outbox, idempotent Kafka consumers, optimistic concurrency, Testcontainers tests.
 
