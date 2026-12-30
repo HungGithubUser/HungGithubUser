@@ -6,7 +6,7 @@ Your AI enters orders, changes bookings or updates stock in another system. I ch
 
 **[One-week check of an AI integration](https://hunggithubuser.github.io/reliable-backend/forward-deployed.html):** €450 fixed, a written report, no fee if you find nothing useful in it. Next step: email hungduong150698@gmail.com what your AI does and which system it writes to.
 
-I'm a .NET backend engineer (ex-Thoughtworks) in Ho Chi Minh City. Some companies call this work forward deployed engineering; I have not had that job title.
+I'm a .NET backend engineer in Ho Chi Minh City. Some companies call this work forward deployed engineering; I have not had that job title.
 
 **No AI involved? I also fix backends**
 
